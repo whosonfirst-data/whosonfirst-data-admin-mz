@@ -33,72 +33,26 @@
     "name:afr_x_preferred":[
         "Maputo"
     ],
-    "name:afr_x_variant":[
-        "Maputo Provinsie"
-    ],
-    "name:avk_x_preferred":[
-        "MozambikaMaputoWinka"
-    ],
-    "name:bar_x_preferred":[
-        "Provinz Maputo"
-    ],
     "name:bul_x_preferred":[
         "\u041c\u0430\u043f\u0443\u0442\u043e"
-    ],
-    "name:bul_x_variant":[
-        "\u041f\u0440\u043e\u0432\u0438\u043d\u0446\u0438\u044f \u041c\u0430\u043f\u0443\u0442\u043e"
-    ],
-    "name:cat_x_preferred":[
-        "Prov\u00edncia de Maputo"
-    ],
-    "name:ceb_x_preferred":[
-        "Maputo Province"
-    ],
-    "name:cym_x_preferred":[
-        "Talaith Maputo"
     ],
     "name:dan_x_preferred":[
         "Maputo"
     ],
-    "name:dan_x_variant":[
-        "Maputo-provinsen"
-    ],
-    "name:deu_x_preferred":[
-        "Provinz Maputo"
-    ],
     "name:ell_x_preferred":[
         "\u039c\u03b1\u03c0\u03bf\u03cd\u03c4\u03bf"
-    ],
-    "name:ell_x_variant":[
-        "\u0395\u03c0\u03b1\u03c1\u03c7\u03af\u03b1 \u039c\u03b1\u03c0\u03bf\u03cd\u03c4\u03bf"
     ],
     "name:eng_x_preferred":[
         "Maputo"
     ],
     "name:eng_x_variant":[
-        "Maputo Province",
         "Maputo [city]"
-    ],
-    "name:epo_x_preferred":[
-        "Provinco Maputo"
     ],
     "name:epo_x_variant":[
         "Maputo"
     ],
-    "name:eus_x_preferred":[
-        "Maputo probintzia"
-    ],
-    "name:fas_x_preferred":[
-        "\u0627\u0633\u062a\u0627\u0646 \u0645\u0627\u067e\u0648\u062a\u0648"
-    ],
     "name:fin_x_preferred":[
         "Maputo"
-    ],
-    "name:fin_x_variant":[
-        "Maputon maakunta"
-    ],
-    "name:fra_x_preferred":[
-        "province de Maputo"
     ],
     "name:fra_x_variant":[
         "Maputo"
@@ -106,98 +60,38 @@
     "name:frr_x_preferred":[
         "Maputo"
     ],
-    "name:frr_x_variant":[
-        "Provinsje Maputo"
-    ],
-    "name:hye_x_preferred":[
-        "\u0544\u0561\u057a\u0578\u0582\u057f\u0578 \u0576\u0561\u0570\u0561\u0576\u0563"
-    ],
-    "name:ind_x_preferred":[
-        "Provinsi Maputo"
-    ],
-    "name:ita_x_preferred":[
-        "Provincia di Maputo"
-    ],
     "name:jpn_x_preferred":[
         "\u30de\u30d7\u30c8\u5dde"
-    ],
-    "name:jpn_x_variant":[
-        "\u30de\u30d7\u30fc\u30c8\u5dde"
-    ],
-    "name:kat_x_preferred":[
-        "\u10db\u10d0\u10de\u10e3\u10e2\u10e3\u10e1 \u10de\u10e0\u10dd\u10d5\u10d8\u10dc\u10ea\u10d8\u10d0"
     ],
     "name:kor_x_preferred":[
         "\ub9c8\ud478\ud22c \uc8fc"
     ],
-    "name:kor_x_variant":[
-        "\ub9c8\ud478\ud1a0 \uc8fc"
-    ],
-    "name:lit_x_preferred":[
-        "Maputu provincija"
-    ],
-    "name:nan_x_preferred":[
-        "Maputo S\u00e9ng"
-    ],
     "name:nld_x_preferred":[
         "Maputo"
-    ],
-    "name:nld_x_variant":[
-        "Maputo provincie"
     ],
     "name:nob_x_preferred":[
         "Maputo"
     ],
-    "name:nob_x_variant":[
-        "Maputo provins"
-    ],
     "name:nor_x_preferred":[
         "Maputo"
-    ],
-    "name:oci_x_preferred":[
-        "Prov\u00edncia de Maputo"
     ],
     "name:pol_x_preferred":[
         "Maputo"
     ],
-    "name:pol_x_variant":[
-        "Prowincja Maputo"
-    ],
     "name:por_x_preferred":[
         "Maputo"
-    ],
-    "name:ron_x_preferred":[
-        "Provincia Maputo"
     ],
     "name:rus_x_preferred":[
         "\u041c\u0430\u043f\u0443\u0442\u0443"
     ],
-    "name:sco_x_preferred":[
-        "Maputo Province"
-    ],
-    "name:spa_x_preferred":[
-        "Provincia de Maputo"
-    ],
     "name:srp_x_preferred":[
         "\u041c\u0430\u043f\u0443\u0442\u043e"
-    ],
-    "name:swa_x_preferred":[
-        "Mkoa wa Maputo"
     ],
     "name:swe_x_preferred":[
         "Maputo"
     ],
-    "name:swe_x_variant":[
-        "Maputo-provinsen"
-    ],
-    "name:tur_x_preferred":[
-        "Maputo B\u00f6lgesi"
-    ],
     "name:ukr_x_preferred":[
         "\u041c\u0430\u043f\u0443\u0442\u0443"
-    ],
-    "name:ukr_x_variant":[
-        "\u041f\u0440\u043e\u0432\u0456\u043d\u0446\u0456\u044f \u041c\u0430\u043f\u0443\u0442\u043e"
     ],
     "name:und_x_variant":[
         "Intend\u00eancia de Louren\u00e7o Marques"
@@ -205,14 +99,8 @@
     "name:urd_x_preferred":[
         "\u0645\u0627\u067e\u0648\u062a\u0648"
     ],
-    "name:urd_x_variant":[
-        "\u0645\u0627\u067e\u0648\u062a\u0648 \u0635\u0648\u0628\u06c1"
-    ],
     "name:vie_x_preferred":[
         "Maputo"
-    ],
-    "name:zho_x_preferred":[
-        "\u9a6c\u666e\u6258\u7701"
     ],
     "name:zul_x_preferred":[
         "Maputo"
@@ -253,13 +141,13 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"MZ11",
-        "gn:id":1040649,
+        "gn:id":1040652,
         "gp:id":2346314,
         "hasc:id":"MZ.MC",
         "iso:code":"MZ-MPM",
         "iso:id":"MZ-MPM",
         "qs_pg:id":1091219,
-        "wd:id":"Q379658",
+        "wd:id":"Q3889",
         "wk:page":"Maputo Province"
     },
     "wof:concordances_official":"iso:code",
@@ -285,7 +173,7 @@
     "wof:lang_x_spoken":[
         "por"
     ],
-    "wof:lastmodified":1695884911,
+    "wof:lastmodified":1796118347,
     "wof:name":"Maputo",
     "wof:parent_id":85632729,
     "wof:placetype":"region",
